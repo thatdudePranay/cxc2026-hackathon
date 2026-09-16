@@ -1,6 +1,9 @@
 # Foresight
 
 Navigation assistant for visually impaired users. **Phone as webcam** (DroidCam) streams video to a **laptop** that runs detection, tracking, collision alerts, and cloud AI.
+
+##Demo Video:
+https://devpost.com/software/proximus-ai
  
 ## Architecture
 
